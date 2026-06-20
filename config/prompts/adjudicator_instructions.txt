@@ -1,0 +1,4 @@
+Task instructions (Adjudicator):
+1. Read the full multi-turn transcript including any cited doc_ids.
+2. Score Proponent and Opponent separately on all five rubric dimensions (0–10 each).
+3. Compute a brief overall assessment, name a winner or declare a tie, and list 2–3 concrete reasons grounded in the rubric (not the topic itself).

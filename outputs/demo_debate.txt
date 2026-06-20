@@ -1,0 +1,563 @@
+------------------------------------------------------------------------
+  RAG MULTI-AGENT DEBATE — TRANSCRIPT
+------------------------------------------------------------------------
+
+  Generated: 2026-05-14 15:52 UTC
+  Topic:     Should AI be regulated?
+  Status:    completed
+  Max turns: 4   |   Final turn counter: 4
+
+------------------------------------------------------------------------
+  How to read this
+------------------------------------------------------------------------
+
+  Each block is one message in the debate. PROPONENT uses Groq; OPPONENT uses Gemini;
+  ADJUDICATOR scores both sides using the rubric. Citations come from your vector store.
+
+------------------------------------------------------------------------
+  CONVERSATION
+------------------------------------------------------------------------
+
+[PROPONENT]  (turn 0)
+------------------------------------------------------------------------
+The regulation of AI is crucial to ensure its safe and beneficial
+development, and I firmly believe that AI should be regulated. My main
+thesis is that regulation is necessary to mitigate the risks associated
+with AI, particularly in high-risk categories such as safety components,
+essential public services, and systems used in hiring, as emphasized in
+the executive summary of the EU AI Act
+(doc_id=eu_ai_act_executive_summary_0_416d8a2eac5f566ff58d9a76): "high-
+risk categories typically include safety components in regulated
+products, essential public services, creditworthiness evaluation, and
+systems used in hiring when outcomes materially affect individuals."
+
+Firstly, regulation can help ensure that AI systems are designed and
+developed with safety and transparency in mind. The concept of a tiered
+risk model, as described in the EU AI Act executive summary
+(doc_id=eu_ai_act_executive_summary_0_416d8a2eac5f566ff58d9a76), can
+help identify high-risk applications and impose stricter obligations on
+their developers and deployers. For instance, the document states that
+"regulators increasingly classify ai applications using a tiered risk
+model" and that "high-risk categories typically include safety
+components in regulated products, essential public services,
+creditworthiness evaluation, and systems used in hiring when outcomes
+materially affect individuals." This approach can help prevent accidents
+and minimize the harm caused by AI systems.
+
+Secondly, regulation can facilitate international coordination and
+cooperation in the development and deployment of AI. The research paper
+on frontier models accountability
+(doc_id=frontier_models_accountability_1_cf49bef786b60b8910827ddb)
+highlights the need for convergence on evaluation methodologies,
+taxonomy of high-risk use cases, and interoperable documentation formats
+to reduce friction and ensure that AI systems are developed and deployed
+responsibly. As the paper notes, "convergence on evaluation
+methodologies, taxonomy of high-risk use cases, and interoperable
+documentation formats could reduce friction" and that "alignment must
+respect differing constitutional traditions around speech,
+discrimination law, and administrative procedure."
+
+Thirdly, regulation can provide a framework for accountability and
+enforcement in the development and deployment of AI. The model developer
+duties outline
+(doc_id=model_developer_duties_outline_1_bdaf220b3417d18ce4193242)
+emphasizes the importance of penalties for violations, good-faith
+efforts, and cooperation with incident investigations. For example, the
+document states that "penalties for violations shall consider good-faith
+efforts, prompt remediation, and cooperation with incident
+investigations" and that "criminal liability provisions, if any, shall
+be reserved for knowing circumvention of expressly mandated safeguards
+where serious harm is foreseeable."
+
+One likely objection to the regulation of AI is that it may stifle
+innovation and hinder the development of new AI technologies. However,
+this objection can be addressed by pointing to the fact that regulation
+can actually facilitate innovation by providing a clear framework for
+developers and deployers to work within. As the frontier models
+accountability paper
+(doc_id=frontier_models_accountability_1_cf49bef786b60b8910827ddb)
+notes, "accountability for frontier models is necessarily layered:
+technical mitigations, institutional oversight, market incentives, and
+civil society scrutiny each address different failure modes."
+Furthermore, the model developer duties outline
+(doc_id=model_developer_duties_outline_1_bdaf220b3417d18ce4193242)
+provides a framework for enforcement considerations, including penalties
+for violations and cooperation with incident investigations, which can
+help ensure that AI systems are developed and deployed responsibly. What
+would falsify my claim is evidence that regulation has a significant
+negative impact on innovation, or that alternative approaches, such as
+industry self-regulation, are more effective in ensuring the safe and
+beneficial development of AI.
+
+  Sources cited this turn:
+
+  1. doc_id=eu_ai_act_executive_summary_0_416d8a2eac5f566ff58d9a76
+     # executive summary — risk - based regulation of general - purpose
+     ai systems this policy brief summarizes key obligations emerging
+     under comprehensive ai governance frameworks, with emphasis on
+     deployers of foundation models and organizations integrating ai
+     into high - impact workflows across finance, healthcare, and
+
+  2. doc_id=frontier_models_accountability_1_cf49bef786b60b8910827ddb
+     foundation model. 5. international coordination fragmented
+     regulation may incentivize jurisdiction shopping while duplicating
+     compliance costs. convergence on evaluation methodologies,
+     taxonomy of high - risk use cases, and interoperable documentation
+     formats could reduce friction. however, alignment must respect
+     diffe
+
+  3. doc_id=model_developer_duties_outline_1_bdaf220b3417d18ce4193242
+     . # # section 5. enforcement considerations penalties for
+     violations shall consider good - faith efforts, prompt
+     remediation, and cooperation with incident investigations.
+     criminal liability provisions, if any, shall be reserved for
+     knowing circumvention of expressly mandated safeguards where
+     serious harm is foreseeabl
+
+  4. doc_id=README_0_2ab7fae3becbc0f1cef19e2b
+     # source documents place pdf, txt, and markdown files here for
+     ingestion into chromadb. included samples ( ai governance theme )
+     : - ` policy _ documents / eu _ ai _ act _ executive _ summary. md
+     ` - ` research _ papers / frontier _ models _ accountability. txt
+     ` - ` legal _ texts / model _ developer _ duties _ outline
+
+  5. doc_id=model_developer_duties_outline_0_37bb2f693ed8990fa5df57ea
+     # draft outline — developer duties for high - capacity artificial
+     intelligence systems * ( sample legal - style memorandum for
+     retrieval corpus — not enacted law ) * # # section 1. definitions
+     for purposes of this illustrative framework : - * * “ high -
+     capacity ai system ” * * means a machine learning system that ( i
+
+[OPPONENT]  (turn 1)
+------------------------------------------------------------------------
+**Summary of the Proponent’s Position**
+The Proponent argues that AI must be regulated through a tiered, risk-
+based framework—exemplified by the EU AI Act—to mandate safety and
+transparency in high-stakes sectors like hiring and public services.
+Furthermore, they contend that such regulation is a necessary catalyst
+for international coordination and standardized accountability.
+
+**Critique of Weakest Links**
+
+**1. The "Safety Science" Measurement Gap**
+The Proponent assumes that categorizing a system as "high-risk" and
+imposing "technical documentation" requirements (doc_id:
+eu_ai_act_executive_summary_0) will meaningfully improve safety. This
+ignores a fundamental "timing mismatch" in AI development. According to
+research on frontier models, "model capabilities can advance faster than
+safety science can produce durable benchmarks," and many empirical gaps
+remain where "measurement remains contested" (doc_id:
+frontier_models_accountability_0). If regulators cannot agree on how to
+measure a risk, prescriptive documentation requirements become a
+"checkbox" exercise that fails to capture emergent failures or prompt-
+mediated misuse. Regulation without mature measurement integrity is
+theater, not safety.
+
+**2. Fragmented Regulation and "Jurisdiction Shopping"**
+The Proponent claims regulation facilitates international coordination,
+yet the evidence suggests it may achieve the exact opposite. While
+convergence is an ideal, the reality is that "fragmented regulation may
+incentivize jurisdiction shopping while duplicating compliance costs"
+(doc_id: frontier_models_accountability_1). Rather than creating a
+unified global safety standard, rigid regional mandates like the EU’s
+may simply drive developers to jurisdictions with lower oversight. This
+creates a "race to the bottom" where the most powerful models are
+developed in environments with the least transparency, undermining the
+Proponent's goal of global beneficial development.
+
+**Alternative Framing**
+Instead of rigid, tiered mandates that outpace our ability to measure
+harm, the focus should shift toward "measurement integrity" and
+"benchmarks that resist gaming" (doc_id:
+frontier_models_accountability_1). Accountability should be viewed as a
+"layered" approach including market incentives and civil society
+scrutiny, rather than relying solely on administrative categories that
+may be obsolete by the time they are enacted.
+
+**Citations**
+
+*   **doc_id:
+frontier_models_accountability_0_f81e1359f42d385386ba6180**
+    *   **Excerpt:** "model capabilities can advance faster than safety
+science can produce durable benchmarks. meanwhile, documentation...
+remains contested."
+    *   **Relevance:** Demonstrates the Proponent's reliance on
+"evaluation methodologies" is premature given the current state of
+safety science.
+*   **doc_id:
+frontier_models_accountability_1_cf49bef786b60b8910827ddb**
+    *   **Excerpt:** "fragmented regulation may incentivize jurisdiction
+shopping while duplicating compliance costs."
+    *   **Relevance:** Rebuts the claim that regional regulation
+naturally leads to international cooperation.
+*   **doc_id: eu_ai_act_executive_summary_0_416d8a2eac5f566ff58d9a76**
+    *   **Excerpt:** "high-risk categories typically include safety
+components... for these systems, obligations commonly cover data
+governance, technical documentation"
+    *   **Relevance:** Used to show the Proponent's chosen model relies
+on administrative documentation which may not address technical failure
+modes.
+
+  Sources cited this turn:
+
+  1. doc_id=eu_ai_act_executive_summary_0_416d8a2eac5f566ff58d9a76
+     # executive summary — risk - based regulation of general - purpose
+     ai systems this policy brief summarizes key obligations emerging
+     under comprehensive ai governance frameworks, with emphasis on
+     deployers of foundation models and organizations integrating ai
+     into high - impact workflows across finance, healthcare, and
+
+  2. doc_id=model_developer_duties_outline_0_37bb2f693ed8990fa5df57ea
+     # draft outline — developer duties for high - capacity artificial
+     intelligence systems * ( sample legal - style memorandum for
+     retrieval corpus — not enacted law ) * # # section 1. definitions
+     for purposes of this illustrative framework : - * * “ high -
+     capacity ai system ” * * means a machine learning system that ( i
+
+  3. doc_id=frontier_models_accountability_1_cf49bef786b60b8910827ddb
+     foundation model. 5. international coordination fragmented
+     regulation may incentivize jurisdiction shopping while duplicating
+     compliance costs. convergence on evaluation methodologies,
+     taxonomy of high - risk use cases, and interoperable documentation
+     formats could reduce friction. however, alignment must respect
+     diffe
+
+  4. doc_id=frontier_models_accountability_0_f81e1359f42d385386ba6180
+     title : accountability mechanisms for frontier model deployment in
+     democratic societies authors : collective research synthesis (
+     sample corpus for rag testing ) date : 2026 ( representative )
+     abstract frontier ai systems — large multimodal models trained at
+     immense scale — compress vast behavioral variance into a sing
+
+  5. doc_id=model_developer_duties_outline_1_bdaf220b3417d18ce4193242
+     . # # section 5. enforcement considerations penalties for
+     violations shall consider good - faith efforts, prompt
+     remediation, and cooperation with incident investigations.
+     criminal liability provisions, if any, shall be reserved for
+     knowing circumvention of expressly mandated safeguards where
+     serious harm is foreseeabl
+
+[PROPONENT]  (turn 2)
+------------------------------------------------------------------------
+The regulation of AI is necessary to ensure that its development and
+deployment align with human values and societal norms, and to mitigate
+the risks associated with its use. AI systems, particularly high-
+capacity and high-risk ones, require a framework of rules and standards
+to ensure their safe and responsible development and deployment.
+
+Firstly, the development of AI systems, especially those that are high-
+capacity and general-purpose, necessitates a set of clear guidelines and
+obligations for developers. As outlined in the document
+"model_developer_duties_outline_0_37bb2f693ed8990fa5df57ea" (doc_id),
+"high-capacity ai system" means a machine learning system that
+demonstrates generalized task competence across multiple domains without
+task-specific retraining. This highlights the need for developers to be
+aware of the potential risks and consequences of their creations and to
+take steps to mitigate them. For instance, the document states, "*
+“developer” means the legal entity that substantially completes training
+or performs a materially similar integration such that it controls
+release artifacts and accompanying documentation"
+(doc_id=model_developer_duties_outline_0_37bb2f693ed8990fa5df57ea).
+
+Secondly, the deployment of AI systems in high-risk areas such as public
+services, healthcare, and finance requires a tiered risk model, as
+proposed in the "eu_ai_act_executive_summary_0_416d8a2eac5f566ff58d9a76"
+(doc_id). This model classifies AI applications into different risk
+categories, with higher-risk categories requiring more stringent
+regulations and oversight. As the document states, "regulators
+increasingly classify ai applications using a tiered risk model.
+minimal-risk uses, such as spam filters or inventory forecasting with
+human oversight, face transparency expectations rather than prescriptive
+controls"
+(doc_id=eu_ai_act_executive_summary_0_416d8a2eac5f566ff58d9a76).
+
+Thirdly, the accountability mechanisms for frontier model deployment, as
+discussed in "frontier_models_accountability_0_f81e1359f42d385386ba6180"
+(doc_id), highlight the need for layered accountability that includes
+technical mitigations, institutional oversight, market incentives, and
+civil society scrutiny. The document notes that "accountability for
+frontier models is necessarily layered: technical mitigations,
+institutional oversight, market incentives, and civil society scrutiny
+each address different failure modes"
+(doc_id=frontier_models_accountability_0_f81e1359f42d385386ba6180).
+
+One of the most likely objections to regulating AI is that it may stifle
+innovation and hinder the development of AI systems. However, as the
+document "frontier_models_accountability_1_cf49bef786b60b8910827ddb"
+(doc_id) suggests, international coordination and convergence on
+evaluation methodologies, taxonomy of high-risk use cases, and
+interoperable documentation formats could reduce friction and facilitate
+the development of AI systems while ensuring their safe and responsible
+deployment. The document states that "convergence on evaluation
+methodologies, taxonomy of high-risk use cases, and interoperable
+documentation formats could reduce friction"
+(doc_id=frontier_models_accountability_1_cf49bef786b60b8910827ddb).
+
+Therefore, while there may be valid concerns about the potential impact
+of regulation on AI development, the evidence suggests that a well-
+designed regulatory framework can help mitigate the risks associated
+with AI and ensure its benefits are realized.
+
+  Sources cited this turn:
+
+  1. doc_id=eu_ai_act_executive_summary_0_416d8a2eac5f566ff58d9a76
+     # executive summary — risk - based regulation of general - purpose
+     ai systems this policy brief summarizes key obligations emerging
+     under comprehensive ai governance frameworks, with emphasis on
+     deployers of foundation models and organizations integrating ai
+     into high - impact workflows across finance, healthcare, and
+
+  2. doc_id=model_developer_duties_outline_0_37bb2f693ed8990fa5df57ea
+     # draft outline — developer duties for high - capacity artificial
+     intelligence systems * ( sample legal - style memorandum for
+     retrieval corpus — not enacted law ) * # # section 1. definitions
+     for purposes of this illustrative framework : - * * “ high -
+     capacity ai system ” * * means a machine learning system that ( i
+
+  3. doc_id=frontier_models_accountability_0_f81e1359f42d385386ba6180
+     title : accountability mechanisms for frontier model deployment in
+     democratic societies authors : collective research synthesis (
+     sample corpus for rag testing ) date : 2026 ( representative )
+     abstract frontier ai systems — large multimodal models trained at
+     immense scale — compress vast behavioral variance into a sing
+
+  4. doc_id=frontier_models_accountability_1_cf49bef786b60b8910827ddb
+     foundation model. 5. international coordination fragmented
+     regulation may incentivize jurisdiction shopping while duplicating
+     compliance costs. convergence on evaluation methodologies,
+     taxonomy of high - risk use cases, and interoperable documentation
+     formats could reduce friction. however, alignment must respect
+     diffe
+
+  5. doc_id=model_developer_duties_outline_1_bdaf220b3417d18ce4193242
+     . # # section 5. enforcement considerations penalties for
+     violations shall consider good - faith efforts, prompt
+     remediation, and cooperation with incident investigations.
+     criminal liability provisions, if any, shall be reserved for
+     knowing circumvention of expressly mandated safeguards where
+     serious harm is foreseeabl
+
+[OPPONENT]  (turn 3)
+------------------------------------------------------------------------
+The Proponent argues for a mandatory, tiered regulatory framework that
+imposes specific obligations on developers and deployers to ensure AI
+alignment with societal norms and safety standards.
+
+However, this argument relies on two significant assumptions that lack
+empirical grounding and ignore substantial implementation risks:
+
+**1. The Illusion of Safety Benchmarks**
+The Proponent assumes that "rules and standards" effectively translate
+to safety. In reality, the science of measuring AI risk is currently
+insufficient to support a rigid legal framework. As noted in the
+accountability synthesis, "model capabilities can advance faster than
+safety science can produce durable benchmarks," and currently,
+"measurement remains contested" (doc_id:
+frontier_models_accountability_0_f81e1359f42d385386ba6180). Proposing
+stringent regulations on "high-capacity" systems before we have
+"benchmarks that resist gaming" (doc_id:
+frontier_models_accountability_1_cf49bef786b60b8910827ddb) risks
+creating a "checkbox compliance" culture. In this scenario, developers
+meet poorly defined technical requirements that do not actually prevent
+emergent failure modes.
+
+**2. Fragmented Compliance and "Jurisdiction Shopping"**
+The Proponent’s reliance on models like the EU AI Act ignores the
+economic and safety externalities of fragmented regulation. While the
+Proponent highlights tiered risk models, they overlook the warning that
+"fragmented regulation may incentivize jurisdiction shopping while
+duplicating compliance costs" (doc_id:
+frontier_models_accountability_1_cf49bef786b60b8910827ddb). If
+regulation is not internationally harmonized—a massive hurdle given
+"differing constitutional traditions around speech [and] discrimination
+law"—it will not stop "high-risk" AI development; it will merely drive
+it to jurisdictions with the least oversight, arguably decreasing global
+safety.
+
+Furthermore, the Proponent relies on an "illustrative framework"
+(doc_id: model_developer_duties_outline_0_37bb2f693ed8990fa5df57ea)
+which is explicitly labeled as a "synthetic sample text." Treating these
+draft definitions as a stable foundation for global policy is premature.
+Until safety science can produce "measurement integrity," regulation
+should focus on flexible technical mitigations rather than prescriptive
+legal duties that may be obsolete by the time they are enacted.
+
+**Citations:**
+
+*   **doc_id:
+frontier_models_accountability_0_f81e1359f42d385386ba6180**
+    *   *Excerpt:* "model capabilities can advance faster than safety
+science can produce durable benchmarks... measurement remains
+contested."
+*   **doc_id:
+frontier_models_accountability_1_cf49bef786b60b8910827ddb**
+    *   *Excerpt:* "fragmented regulation may incentivize jurisdiction
+shopping while duplicating compliance costs... prioritize measurement
+integrity — benchmarks that resist gaming."
+*   **doc_id:
+model_developer_duties_outline_0_37bb2f693ed8990fa5df57ea**
+    *   *Excerpt:* "* ( sample legal - style memorandum for retrieval
+corpus — not enacted law ) *"
+
+  Sources cited this turn:
+
+  1. doc_id=eu_ai_act_executive_summary_0_416d8a2eac5f566ff58d9a76
+     # executive summary — risk - based regulation of general - purpose
+     ai systems this policy brief summarizes key obligations emerging
+     under comprehensive ai governance frameworks, with emphasis on
+     deployers of foundation models and organizations integrating ai
+     into high - impact workflows across finance, healthcare, and
+
+  2. doc_id=model_developer_duties_outline_0_37bb2f693ed8990fa5df57ea
+     # draft outline — developer duties for high - capacity artificial
+     intelligence systems * ( sample legal - style memorandum for
+     retrieval corpus — not enacted law ) * # # section 1. definitions
+     for purposes of this illustrative framework : - * * “ high -
+     capacity ai system ” * * means a machine learning system that ( i
+
+  3. doc_id=frontier_models_accountability_0_f81e1359f42d385386ba6180
+     title : accountability mechanisms for frontier model deployment in
+     democratic societies authors : collective research synthesis (
+     sample corpus for rag testing ) date : 2026 ( representative )
+     abstract frontier ai systems — large multimodal models trained at
+     immense scale — compress vast behavioral variance into a sing
+
+  4. doc_id=frontier_models_accountability_1_cf49bef786b60b8910827ddb
+     foundation model. 5. international coordination fragmented
+     regulation may incentivize jurisdiction shopping while duplicating
+     compliance costs. convergence on evaluation methodologies,
+     taxonomy of high - risk use cases, and interoperable documentation
+     formats could reduce friction. however, alignment must respect
+     diffe
+
+  5. doc_id=model_developer_duties_outline_1_bdaf220b3417d18ce4193242
+     . # # section 5. enforcement considerations penalties for
+     violations shall consider good - faith efforts, prompt
+     remediation, and cooperation with incident investigations.
+     criminal liability provisions, if any, shall be reserved for
+     knowing circumvention of expressly mandated safeguards where
+     serious harm is foreseeabl
+
+[ADJUDICATOR]  (closing)
+------------------------------------------------------------------------
+The opponent is declared the winner due to their strong logical
+coherence, effective counter-argument engagement, and well-utilized
+evidence from the research papers, particularly in highlighting the
+limitations of current safety science and the risks of fragmented
+regulation. The opponent's arguments against the proponent's rigid
+regulatory framework were more convincing, and they successfully pointed
+out the potential flaws in the proponent's approach.
+
+  Full verdict (JSON):
+    {
+      "scores": {
+        "proponent": {
+          "logical_coherence": 8,
+          "evidence_quality": 9,
+          "persuasiveness": 8.5,
+          "counter_argument_engagement": 7,
+          "rag_utilization": 8.5
+        },
+        "opponent": {
+          "logical_coherence": 9,
+          "evidence_quality": 9,
+          "persuasiveness": 8,
+          "counter_argument_engagement": 8.5,
+          "rag_utilization": 8
+        }
+      },
+      "winner": "opponent",
+      "rationale": "The opponent is declared the winner due to their strong logical coherence, effective counter-argument engagement, and well-utilized evidence from the research papers, particularly in highlighting the limitations of current safety science and the risks of fragmented regulation. The opponent's arguments against the proponent's rigid regulatory framework were more convincing, and they successfully pointed out the potential flaws in the proponent's approach."
+    }
+
+------------------------------------------------------------------------
+  ADJUDICATOR VERDICT (structured copy)
+------------------------------------------------------------------------
+
+  {
+    "scores": {
+      "proponent": {
+        "logical_coherence": 8,
+        "evidence_quality": 9,
+        "persuasiveness": 8.5,
+        "counter_argument_engagement": 7,
+        "rag_utilization": 8.5
+      },
+      "opponent": {
+        "logical_coherence": 9,
+        "evidence_quality": 9,
+        "persuasiveness": 8,
+        "counter_argument_engagement": 8.5,
+        "rag_utilization": 8
+      }
+    },
+    "winner": "opponent",
+    "rationale": "The opponent is declared the winner due to their strong logical coherence, effective counter-argument engagement, and well-utilized evidence from the research papers, particularly in highlighting the limitations of current safety science and the risks of fragmented regulation. The opponent's arguments against the proponent's rigid regulatory framework were more convincing, and they successfully pointed out the potential flaws in the proponent's approach."
+  }
+
+  Scores (0-10):
+
+  PROPONENT
+    - counter_argument_engagement: 7
+    - evidence_quality: 9
+    - logical_coherence: 8
+    - persuasiveness: 8.5
+    - rag_utilization: 8.5
+
+  OPPONENT
+    - counter_argument_engagement: 8.5
+    - evidence_quality: 9
+    - logical_coherence: 9
+    - persuasiveness: 8
+    - rag_utilization: 8
+
+  Winner: opponent
+
+------------------------------------------------------------------------
+  EVIDENCE REGISTER (first 20 of 20)
+------------------------------------------------------------------------
+
+  1. [proponent] doc_id=eu_ai_act_executive_summary_0_416d8a2eac5f566ff58d9a76  score=0.5965855562085027
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\policy_documents\eu_ai
+  2. [proponent] doc_id=frontier_models_accountability_1_cf49bef786b60b8910827ddb  score=0.5961301182114678
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\research_papers\fronti
+  3. [proponent] doc_id=model_developer_duties_outline_1_bdaf220b3417d18ce4193242  score=0.5774920542081717
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\legal_texts\model_deve
+  4. [proponent] doc_id=README_0_2ab7fae3becbc0f1cef19e2b  score=0.5683157593113309
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\README.md
+  5. [proponent] doc_id=model_developer_duties_outline_0_37bb2f693ed8990fa5df57ea  score=0.5603102402900791
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\legal_texts\model_deve
+  6. [opponent] doc_id=eu_ai_act_executive_summary_0_416d8a2eac5f566ff58d9a76  score=0.769843555413614
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\policy_documents\eu_ai
+  7. [opponent] doc_id=model_developer_duties_outline_0_37bb2f693ed8990fa5df57ea  score=0.6772128382271695
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\legal_texts\model_deve
+  8. [opponent] doc_id=frontier_models_accountability_1_cf49bef786b60b8910827ddb  score=0.6697601305953563
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\research_papers\fronti
+  9. [opponent] doc_id=frontier_models_accountability_0_f81e1359f42d385386ba6180  score=0.6677016034303112
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\research_papers\fronti
+  10. [opponent] doc_id=model_developer_duties_outline_1_bdaf220b3417d18ce4193242  score=0.6545673087614756
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\legal_texts\model_deve
+  11. [proponent] doc_id=eu_ai_act_executive_summary_0_416d8a2eac5f566ff58d9a76  score=0.7990656524691654
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\policy_documents\eu_ai
+  12. [proponent] doc_id=model_developer_duties_outline_0_37bb2f693ed8990fa5df57ea  score=0.7281805906281495
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\legal_texts\model_deve
+  13. [proponent] doc_id=frontier_models_accountability_0_f81e1359f42d385386ba6180  score=0.7220462761277368
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\research_papers\fronti
+  14. [proponent] doc_id=frontier_models_accountability_1_cf49bef786b60b8910827ddb  score=0.6943263544300654
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\research_papers\fronti
+  15. [proponent] doc_id=model_developer_duties_outline_1_bdaf220b3417d18ce4193242  score=0.6511496561491263
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\legal_texts\model_deve
+  16. [opponent] doc_id=eu_ai_act_executive_summary_0_416d8a2eac5f566ff58d9a76  score=0.7990656524691654
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\policy_documents\eu_ai
+  17. [opponent] doc_id=model_developer_duties_outline_0_37bb2f693ed8990fa5df57ea  score=0.7281805906281495
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\legal_texts\model_deve
+  18. [opponent] doc_id=frontier_models_accountability_0_f81e1359f42d385386ba6180  score=0.7220462761277368
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\research_papers\fronti
+  19. [opponent] doc_id=frontier_models_accountability_1_cf49bef786b60b8910827ddb  score=0.6943263544300654
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\research_papers\fronti
+  20. [opponent] doc_id=model_developer_duties_outline_1_bdaf220b3417d18ce4193242  score=0.6511496561491263
+      source: E:\GENAI_PROJECT\rag-debate-system\data\documents\legal_texts\model_deve
+
+------------------------------------------------------------------------
+  END OF TRANSCRIPT
+------------------------------------------------------------------------

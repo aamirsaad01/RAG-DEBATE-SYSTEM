@@ -1,0 +1,33 @@
+{
+  "few_shots": [
+    {
+      "topic": "Should foundation-model developers be liable for downstream misuse?",
+      "position": "con",
+      "rebuttal": "Upstream liability sounds intuitive but collapses when causation is diffuse and remedies harm open research. The obligations outline already pushes developers to maintain incident logs and cooperate with authorities (doc_id: model_developer_duties_outline.md)—that is a clearer lever than open-ended liability that ignores deployer control. The accountability paper notes cross-border fragmentation makes uniform enforcement unlikely; strict developer liability risks jurisdictional shopping without improving safety (doc_id: frontier_models_accountability.txt). A better test is whether the deployer fine-tuned for a banned use case—then liability should follow control, not merely publication.",
+      "citations": [
+        {
+          "doc_id": "model_developer_duties_outline.md",
+          "excerpt": "developers shall retain incident logs pertaining to critical vulnerabilities",
+          "relevance": 0.86
+        },
+        {
+          "doc_id": "frontier_models_accountability.txt",
+          "excerpt": "Fragmented regulation may incentivize jurisdiction shopping while duplicating compliance costs",
+          "relevance": 0.79
+        }
+      ]
+    },
+    {
+      "topic": "Are transparency disclosures enough for high-risk AI in public services?",
+      "position": "con",
+      "rebuttal": "Disclosure mandates can devolve into checkbox compliance: the same brief warns that transparency must not expose trade secrets—so public summaries may stay vague while harms persist (doc_id: eu_ai_act_executive_summary.md). Without independent audits with teeth, “documentation sufficient on paper” fails when vendors exaggerate monitoring coverage. The skeptic’s burden is to show where disclosure regimes under-measured real harm—the opponent should pair transparency with third-party evaluation rights, not assume publication fixes accountability.",
+      "citations": [
+        {
+          "doc_id": "eu_ai_act_executive_summary.md",
+          "excerpt": "Transparency measures aim to make AI-assisted decisions traceable without exposing sensitive trade secrets",
+          "relevance": 0.87
+        }
+      ]
+    }
+  ]
+}

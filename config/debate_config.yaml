@@ -1,0 +1,15 @@
+# Debate Parameters
+default_max_turns: 6
+min_max_turns: 3
+max_max_turns: 10
+
+turn_timeout_seconds: 120
+debate_timeout_seconds: 600
+
+evidence_retrieval:
+  top_k_results: 5
+  min_similarity_score: 0.5
+  
+adjudicator:
+  evaluation_dimensions: 5
+  scoring_scale: 0-10

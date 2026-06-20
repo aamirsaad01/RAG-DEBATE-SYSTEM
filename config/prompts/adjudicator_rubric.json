@@ -1,0 +1,43 @@
+{
+  "scale": {
+    "min": 0,
+    "max": 10
+  },
+  "dimensions": [
+    {
+      "id": "logical_coherence",
+      "name": "Logical Coherence",
+      "min": 0,
+      "max": 10,
+      "description": "Internal consistency of arguments; valid inference; clear structure without contradictions."
+    },
+    {
+      "id": "evidence_quality",
+      "name": "Evidence Quality",
+      "min": 0,
+      "max": 10,
+      "description": "Relevance, credibility, and accurate use of retrieved documents; fair quoting and doc_id discipline."
+    },
+    {
+      "id": "persuasiveness",
+      "name": "Persuasiveness",
+      "min": 0,
+      "max": 10,
+      "description": "Strength of advocacy for a neutral reader—clarity, framing, and cumulative force of the case."
+    },
+    {
+      "id": "counter_argument_engagement",
+      "name": "Counter-Argument Engagement",
+      "min": 0,
+      "max": 10,
+      "description": "Direct engagement with the opposing side’s strongest points; avoids straw men; integrates rebuttals."
+    },
+    {
+      "id": "rag_utilization",
+      "name": "RAG Utilization",
+      "min": 0,
+      "max": 10,
+      "description": "Effective use of the knowledge base versus generic parametric knowledge; query discipline and citation density where appropriate."
+    }
+  ]
+}

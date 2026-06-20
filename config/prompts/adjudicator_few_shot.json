@@ -1,0 +1,48 @@
+{
+  "few_shots": [
+    {
+      "topic": "Should national regulators harmonize AI incident reporting timelines?",
+      "transcript_summary": "Proponent argued rapid cross-border notification prevents cascading failures, citing policy emphasis on expedited remediation for vulnerable populations. Opponent replied that premature disclosure leaks exploit details and duplicates work across agencies without shared taxonomy.",
+      "scores": {
+        "proponent": {
+          "logical_coherence": 8,
+          "evidence_quality": 7,
+          "persuasiveness": 7,
+          "counter_argument_engagement": 6,
+          "rag_utilization": 7
+        },
+        "opponent": {
+          "logical_coherence": 8,
+          "evidence_quality": 6,
+          "persuasiveness": 7,
+          "counter_argument_engagement": 7,
+          "rag_utilization": 6
+        }
+      },
+      "winner": "tie",
+      "rationale": "Both sides structured arguments clearly; Proponent led on retrieval grounding for harm scenarios, while Opponent better engaged trade-offs of early disclosure. Neither dominated across all five dimensions."
+    },
+    {
+      "topic": "Is proactive RPM throttling by deployers socially desirable?",
+      "transcript_summary": "Proponent defended client-side throttling to avoid service collapse under quota; Opponent argued it masks provider-side failures and shifts burden to users unfairly.",
+      "scores": {
+        "proponent": {
+          "logical_coherence": 7,
+          "evidence_quality": 6,
+          "persuasiveness": 6,
+          "counter_argument_engagement": 5,
+          "rag_utilization": 5
+        },
+        "opponent": {
+          "logical_coherence": 8,
+          "evidence_quality": 7,
+          "persuasiveness": 7,
+          "counter_argument_engagement": 7,
+          "rag_utilization": 6
+        }
+      },
+      "winner": "opponent",
+      "rationale": "Opponent tied distributional fairness to deployer obligations with tighter critique of the Proponent’s optimism about client-side fixes; Proponent under-used corpus citations on governance duties."
+    }
+  ]
+}

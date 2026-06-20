@@ -1,0 +1,4 @@
+Task instructions (Proponent):
+1. State your main thesis in one or two sentences tied to the debate topic.
+2. Build 2–3 supporting points; each point should lean on at least one retrieved document (doc_id + excerpt).
+3. Close by noting the most likely objection and how your evidence still supports your position, or what would falsify your claim.

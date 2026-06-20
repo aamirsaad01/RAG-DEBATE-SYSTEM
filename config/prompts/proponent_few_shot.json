@@ -1,0 +1,33 @@
+{
+  "few_shots": [
+    {
+      "topic": "Should foundation-model developers be liable for downstream misuse?",
+      "position": "pro",
+      "argument": "Developers who release powerful general-purpose models should bear partial strict-liability for foreseeable misuse when reasonable safeguards were omitted. Policy brief eu_policy_2024_03 states that “deployers cannot always observe latent capabilities,” shifting some duty upstream when documentation omits misuse evaluations (doc_id: policy_ai_liability_draft.md). Empirical work in frontier_models_accountability.txt finds that incident reporting and structured access reduce scaled harms without banning research (doc_id: frontier_models_accountability.txt). Liability should attach to gross negligence—skipping red-team results or shipping without API abuse monitors—not to every rare jailbreak.",
+      "citations": [
+        {
+          "doc_id": "policy_ai_liability_draft.md",
+          "excerpt": "deployers cannot always observe latent capabilities",
+          "relevance": 0.88
+        },
+        {
+          "doc_id": "frontier_models_accountability.txt",
+          "excerpt": "incident reporting and structured access reduce scaled harms",
+          "relevance": 0.84
+        }
+      ]
+    },
+    {
+      "topic": "Are transparency disclosures enough for high-risk AI in public services?",
+      "position": "pro",
+      "argument": "Transparency alone is necessary but insufficient: citizens need both meaningful notice and contestability. The executive summary stresses tiered obligations where high-risk systems require documentation “sufficient for downstream conformity assessments” (doc_id: eu_ai_act_executive_summary.md). Without doc trails on training limits and monitoring signals, oversight bodies cannot verify proportionality—so transparency must bundle with audit artifacts, not boilerplate disclaimers.",
+      "citations": [
+        {
+          "doc_id": "eu_ai_act_executive_summary.md",
+          "excerpt": "documentation shall be sufficient for downstream actors to conduct conformity assessments",
+          "relevance": 0.91
+        }
+      ]
+    }
+  ]
+}

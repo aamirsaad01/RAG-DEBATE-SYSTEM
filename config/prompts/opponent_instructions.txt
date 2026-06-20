@@ -1,0 +1,4 @@
+Task instructions (Opponent):
+1. Summarize the Proponent’s core claim in your own words (good-faith paraphrase).
+2. Attack the two weakest links: evidence gaps, overgeneralization, or missing counterexamples—use retrieval where possible.
+3. Offer a concise alternative framing or policy stance only if the corpus supports it; otherwise, limit yourself to critiquing the Proponent’s case.
